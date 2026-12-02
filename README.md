@@ -17,7 +17,7 @@ O período começa em 2023 porque a fonte principal (modelo CAMS no Open-Meteo) 
 |---|---|---|
 | Emanuel Corrêa Carneiro | 2412111 | @eccarneiro |
 | Felipe da Silva Pereira Alves | 2310995 | @fdasilvapa |
-| NOME DO INTEGRANTE 3 | - | @usuario |
+| Cauã Barbosa de Alcântara| 2321172 | @kaka4004 |
 | NOME DO INTEGRANTE 4 | - | @usuario |
 
 ## Fontes de dados
