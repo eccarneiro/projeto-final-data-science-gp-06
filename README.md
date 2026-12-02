@@ -8,7 +8,8 @@
 
 **Pergunta-guia:** *Queimadas e tempo seco explicam os piores dias de ar em Anápolis?*
 
-Período analisado: 01/01/2024 a 31/12/2025 (duas temporadas secas completas).
+Período analisado: **01/01/2023 a 31/12/2025** (três anos completos, três temporadas secas).
+O período começa em 2023 porque a fonte principal (modelo CAMS no Open-Meteo) só tem dados para Anápolis a partir de 03/08/2022.
 
 ## Integrantes
 
@@ -25,7 +26,7 @@ Período analisado: 01/01/2024 a 31/12/2025 (duas temporadas secas completas).
 |---|---|---|---|---|---|---|
 | 1 | Open-Meteo **Air Quality API** (modelo CAMS global): PM10, PM2.5, CO, O₃, SO₂, poeira, UV — horário, Anápolis | **Principal** (trabalho de limpeza) | Open-Meteo / Copernicus (CAMS) | [documentação](https://open-meteo.com/en/docs/air-quality-api) · [consulta usada](https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-16.3267&longitude=-48.9522&hourly=pm10,pm2_5,dust,uv_index,carbon_dioxide,carbon_monoxide,uv_index_clear_sky,ozone,sulphur_dioxide&timezone=America%2FSao_Paulo&domains=cams_global&start_date=2025-01-01&end_date=2025-12-31) | API → JSON | 02/12/2026 |
 | 2 | Open-Meteo **Historical Weather API** (reanálise ERA5): temperatura, umidade, chuva, vento — horário, Anápolis | Nova 1 — clima | Open-Meteo / ECMWF | [documentação](https://open-meteo.com/en/docs/historical-weather-api) · [consulta usada](https://archive-api.open-meteo.com/v1/archive?latitude=-16.3267&longitude=-48.9522&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m&timezone=America%2FSao_Paulo&start_date=2025-01-01&end_date=2025-12-31) | API → JSON | 02/12/2026 |
-| 3 | **INPE — Programa Queimadas**: focos de calor detectados pelo satélite de referência (2024: recorte GO; 2025: Brasil, filtrado para GO) | Nova 2 — queimadas (**publicador diferente**) | INPE | [portal](https://terrabrasilis.dpi.inpe.br/queimadas/portal/) · [arquivos anuais](https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/anual/) | CSV (.zip) | 02/12/2026 |
+| 3 | **INPE — Programa Queimadas**: focos de calor detectados pelo satélite de referência (2023 e 2024: recorte GO; 2025: Brasil, filtrado para GO) | Nova 2 — queimadas (**publicador diferente**) | INPE | [portal](https://terrabrasilis.dpi.inpe.br/queimadas/portal/) · [arquivos anuais](https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/anual/) | CSV (.zip) | 02/12/2026 |
 
 As URLs exatas de cada arquivo baixado (um por ano) e a data de coleta estão em
 [`dados/brutos/registro_coleta.csv`](dados/brutos/registro_coleta.csv). Os arquivos brutos estão versionados em `dados/brutos/` (≈ 8 MB no total).
