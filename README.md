@@ -12,12 +12,12 @@ Período analisado: 01/01/2024 a 31/12/2025 (duas temporadas secas completas).
 
 ## Integrantes
 
-| Nome | GitHub |
-|---|---|
-| Emanuel Corrêa Carneiro | @eccarneiro |
-| Felipe da Silva Pereira Alves | @fdasilvapa |
-| NOME DO INTEGRANTE 3 | @usuario |
-| NOME DO INTEGRANTE 4 | @usuario |
+| Nome | Matrícula | GitHub |
+|---|---|---|
+| Emanuel Corrêa Carneiro | 2412111 | @eccarneiro |
+| Felipe da Silva Pereira Alves | 2310995 | @fdasilvapa |
+| NOME DO INTEGRANTE 3 | - | @usuario |
+| NOME DO INTEGRANTE 4 | - | @usuario |
 
 ## Fontes de dados
 
