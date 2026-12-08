@@ -34,6 +34,10 @@ As URLs exatas de cada arquivo baixado (um por ano) e a data de coleta estão em
 **Chave de junção:** `data` (dia, fuso `America/Sao_Paulo`). Ar e clima são horários e foram agregados por dia.
 Os focos do INPE vêm em UTC, foram convertidos para a hora local e contados por dia.
 
+## Resultado em uma frase
+
+**Em parte.** No dia a dia, o vento fraco e o fogo regional acumulado (focos num raio de 300 km, em 7 dias) pesam mais que a contagem de focos em Goiás ou o ar seco. Só 13 dos 1.096 dias passaram do limite da OMS (15 µg/m³), 11 deles em 2024. Detalhes em [`docs/resumo_executivo.pdf`](docs/resumo_executivo.pdf).
+
 ## Estrutura do repositório
 
 ```
@@ -43,14 +47,18 @@ projeto-final-data-science-gp-06/
 ├── dados/
 │   ├── brutos/        # respostas das APIs (JSON) e CSVs do INPE (.zip) + registro_coleta.csv
 │   ├── tratados/      # CSVs após limpeza e integração
-│   └── projeto.db     # (CP2) banco SQLite
+│   └── projeto.db     # banco SQLite (gerado pelo notebook 02)
 ├── notebooks/
-│   ├── 01_extracao_integracao.ipynb
-│   ├── 02_etl_sql.ipynb            # (CP2)
-│   └── 03_eda_visualizacao.ipynb   # (CP3)
-├── sql/consultas.sql               # (CP2)
-├── figuras/                        # gráficos em PNG (CP3)
-└── docs/                           # dicionário, diagrama, resumo executivo, slides (entrega final)
+│   ├── 01_extracao_integracao.ipynb   # extrair, limpar, integrar
+│   ├── 02_etl_sql.ipynb               # carregar no SQLite e rodar as consultas
+│   └── 03_eda_visualizacao.ipynb      # 8 gráficos, antes/depois e painel final
+├── sql/consultas.sql                  # 12 consultas
+├── figuras/                           # gráficos em PNG
+└── docs/
+    ├── dicionario_dados.md
+    ├── diagrama_pipeline.png
+    ├── resumo_executivo.pdf
+    └── pitch_slides.pdf
 ```
 
 ## Como rodar
@@ -58,18 +66,21 @@ projeto-final-data-science-gp-06/
 ```bash
 pip install -r requirements.txt
 cd notebooks
-jupyter notebook 01_extracao_integracao.ipynb   # Kernel → Restart & Run All
+jupyter notebook          # abrir e rodar, na ordem, 01, 02 e 03 (Kernel → Restart & Run All)
 ```
 
-Na primeira execução sem os arquivos brutos, o notebook baixa tudo das APIs e grava em `dados/brutos/`.
-Depois disso, ele usa os arquivos locais.
+* Os arquivos brutos já estão em `dados/brutos/`; sem eles, o notebook 01 baixa tudo das APIs.
+* O notebook 02 **recria** `dados/projeto.db` do zero a partir de `dados/tratados/`.
+* O notebook 03 lê o banco e grava os gráficos em `figuras/`.
+* Para rodar as consultas fora do Jupyter: `sqlite3 dados/projeto.db < sql/consultas.sql`.
 
 ## Status
 
-- [x] **CP1:** fontes extraídas, limpas, chave harmonizada e merges validados (`indicator=True`, `validate=`)
-- [ ] CP2: banco SQLite e consultas
-- [ ] CP3: perguntas, hipóteses e rascunho do painel
-- [ ] Entrega final: resumo executivo, slides e vídeo do pitch
+- [x] **CP1:** fontes extraídas, limpas, chave harmonizada e merges validados
+- [x] **CP2:** banco SQLite e consultas
+- [x] **CP3:** perguntas, hipóteses, gráficos e painel
+- [x] Resumo executivo, slides e dicionário de dados
+- [ ] Vídeo do pitch
 
 ## Vídeo do pitch
 
