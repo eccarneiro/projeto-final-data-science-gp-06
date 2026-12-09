@@ -84,4 +84,4 @@ jupyter notebook          # abrir e rodar, na ordem, 01, 02 e 03 (Kernel → Res
 
 ## Vídeo do pitch
 
-_(https://drive.google.com/file/d/1tbfnnpKmyqUtBUqCcDndRFnagk9h1VZ6/view?usp=sharing)_
+_(https://drive.google.com/file/d/1wKm9Jg9x5WK5jWv8O-FhZwFgECh2HV4u/view?usp=sharing)_
