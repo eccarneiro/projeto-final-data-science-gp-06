@@ -80,7 +80,7 @@ jupyter notebook          # abrir e rodar, na ordem, 01, 02 e 03 (Kernel → Res
 - [x] **CP2:** banco SQLite e consultas
 - [x] **CP3:** perguntas, hipóteses, gráficos e painel
 - [x] Resumo executivo, slides e dicionário de dados
-- [ ] Vídeo do pitch
+- [x] Vídeo do pitch
 
 ## Vídeo do pitch
 
